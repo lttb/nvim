@@ -1,6 +1,6 @@
 -- vim:fileencoding=utf-8:foldmethod=marker
 
-vim.lsp.set_log_level('off')
+vim.lsp.log.set_level('off')
 
 --stylua: ignore start
 

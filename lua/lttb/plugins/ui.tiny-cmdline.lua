@@ -34,10 +34,11 @@ return {
           targets = 'msg',
           msg = {
             height = 0.5,
-            timeout = 6000,
           },
         },
       })
+      -- nvim 0.13 moved the msg timeout from ui2 config into 'messagesopt'.
+      vim.opt.messagesopt:append('timeout:6000')
 
       require('tiny-cmdline').setup({
         width = { value = '60%' },
